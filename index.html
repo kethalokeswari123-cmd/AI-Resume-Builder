@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - AI Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">✦ Resume<span>AI</span></a>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#features">Features</a>
+            <a href="#career">Create Resume</a>
+            <a href="#about">About</a>
+        </div>
+
+        <a href="#career" class="nav-button">Get Started →</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">✦ SMART AI RESUME BUILDER</span>
+
+            <h1>
+                Build Your Dream Career
+                <span>With ResumeAI.</span>
+            </h1>
+
+            <p>
+                Create professional resumes with ease.
+                Showcase your skills, experience and achievements
+                with beautiful, job-ready resume designs.
+            </p>
+
+            <a href="#career" class="primary-button">
+                Create My Resume →
+            </a>
+
+            <div class="hero-stats">
+                <div><h3>AI</h3><p>Smart Writing</p></div>
+                <div><h3>ATS</h3><p>Friendly Design</p></div>
+                <div><h3>PDF</h3><p>Easy Download</p></div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="resume-card">
+                <div class="avatar">JD</div>
+                <h2>John Doe</h2>
+                <p class="job-title">Software Developer</p>
+                <hr>
+
+                <h4>PROFILE</h4>
+                <p>Passionate developer with strong technical skills.</p>
+
+                <h4>TECHNICAL SKILLS</h4>
+                <div class="skills">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>HTML</span>
+                </div>
+
+                <h4>EXPERIENCE</h4>
+                <p>Software Developer | 2023 - Present</p>
+
+                <div class="ai-badge">✦ Professional Resume Preview</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAREER SELECTION -->
+    <section class="career-section" id="career">
+        <span class="tag">GET STARTED</span>
+        <h2>Choose Your Career Level</h2>
+        <p>Select your career level to create your resume.</p>
+
+        <div class="career-cards">
+            <div class="career-card">
+                <div class="career-icon">🎓</div>
+                <h3>I'm a Fresher</h3>
+                <p>
+                    Create your first resume. Highlight your education,
+                    technical skills, projects and certifications.
+                </p>
+                <button onclick="selectCareer('fresher')">
+                    Build Fresher Resume →
+                </button>
+            </div>
+
+            <div class="career-card">
+                <div class="career-icon">💼</div>
+                <h3>I'm Experienced</h3>
+                <p>
+                    Showcase your work experience, achievements,
+                    professional skills and career growth.
+                </p>
+                <button onclick="selectCareer('experienced')">
+                    Build Experienced Resume →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME FORM -->
+    <section class="form-section" id="resume-builder" hidden>
+        <span class="tag">CREATE YOUR RESUME</span>
+        <h2 id="formTitle">Build Your Resume</h2>
+        <p>Enter your details below.</p>
+
+        <form id="detailsForm">
+            <div id="dynamicFields"></div>
+
+            <button type="submit" class="generate-btn">
+                Generate My Resume →
+            </button>
+        </form>
+    </section>
+
+    <!-- RESUME PREVIEW -->
+    <section class="preview-section" id="previewSection" hidden>
+        <div class="preview-heading">
+            <span class="tag">YOUR RESUME</span>
+            <h2>Resume Preview</h2>
+        </div>
+
+        <div id="resumePreview" class="resume-paper"></div>
+
+        <div class="preview-actions">
+            <button onclick="window.print()" class="download-btn">
+                Download / Save as PDF
+            </button>
+            <button onclick="editResume()" class="edit-btn">
+                Edit Resume
+            </button>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-section" id="features">
+        <span class="tag">OUR FEATURES</span>
+        <h2>Everything You Need</h2>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <span>🤖</span>
+                <h3>AI Resume Writing</h3>
+                <p>AI-assisted professional resume content.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>📊</span>
+                <h3>ATS Compatibility</h3>
+                <p>Prepare resumes with ATS-friendly formatting.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🎨</span>
+                <h3>Professional Design</h3>
+                <p>Beautiful and clean resume layouts.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>📄</span>
+                <h3>PDF Download</h3>
+                <p>Save your resume as a PDF document.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="about">
+        <h2>✦ ResumeAI</h2>
+        <p>Build your future. One resume at a time.</p>
+        <p>© 2026 ResumeAI. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

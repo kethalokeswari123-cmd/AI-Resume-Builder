@@ -1,0 +1,610 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f9ff;
+    color: #202044;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #5545d9;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a04de8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #6651df;
+}
+
+.nav-button {
+    background: #5545d9;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #efedff, #f8faff, #edf5ff);
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e9e5ff;
+    color: #5545d9;
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    display: block;
+    color: #7651df;
+}
+
+.hero-content > p {
+    color: #666b83;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #5545d9, #994fe6);
+    color: white;
+    text-decoration: none;
+    padding: 16px 25px;
+    border-radius: 9px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #5545d944;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.hero-stats h3 {
+    color: #5545d9;
+    font-size: 22px;
+}
+
+.hero-stats p {
+    color: #777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* HERO RESUME CARD */
+.hero-image {
+    width: 390px;
+    max-width: 100%;
+    animation: float 4s ease-in-out infinite;
+}
+
+.resume-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px #39308022;
+}
+
+.avatar {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #5545d9, #a04de8);
+    color: white;
+    border-radius: 50%;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.resume-card h2 {
+    color: #29264b;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    color: #777;
+    font-size: 14px;
+}
+
+.resume-card hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #eee;
+}
+
+.resume-card h4 {
+    color: #5545d9;
+    font-size: 12px;
+    margin: 20px 0 10px;
+}
+
+.resume-card p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills span {
+    background: #eeeaff;
+    color: #5545d9;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.ai-badge {
+    margin-top: 22px;
+    background: #e8f8ef;
+    color: #16834f;
+    padding: 12px;
+    border-radius: 7px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* CAREER SECTION */
+.career-section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.career-section h2,
+.features-section h2,
+.preview-heading h2 {
+    font-size: 34px;
+    margin: 20px 0 12px;
+}
+
+.career-section > p {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.career-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.career-card {
+    background: white;
+    padding: 40px 30px;
+    border: 1px solid #ecebfa;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px #00000008;
+    transition: 0.3s;
+}
+
+.career-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #5041be20;
+}
+
+.career-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.career-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.career-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.career-card button,
+.generate-btn,
+.download-btn,
+.edit-btn {
+    margin-top: 25px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #5545d9;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.career-card button:hover,
+.generate-btn:hover,
+.download-btn:hover {
+    background: #3829ac;
+    transform: translateY(-2px);
+}
+
+/* FORM SECTION */
+.form-section {
+    padding: 75px 8%;
+    text-align: center;
+    background: #f1f0ff;
+}
+
+.form-section h2 {
+    font-size: 32px;
+    margin: 20px 0 10px;
+}
+
+.form-section > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+#detailsForm {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    text-align: left;
+    box-shadow: 0 10px 35px #32287812;
+}
+
+#dynamicFields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #6651df;
+    box-shadow: 0 0 0 3px #6651df18;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.generate-btn {
+    width: 100%;
+    background: linear-gradient(90deg, #5545d9, #994fe6);
+}
+
+/* PREVIEW */
+.preview-section {
+    padding: 70px 8%;
+    background: #f8f9ff;
+}
+
+.preview-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.resume-paper {
+    max-width: 800px;
+    margin: auto;
+    padding: 45px;
+    background: white;
+    min-height: 500px;
+    box-shadow: 0 8px 30px #00000012;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.resume-paper h2 {
+    color: #5545d9;
+    font-size: 30px;
+}
+
+.resume-paper h3 {
+    color: #5545d9;
+    margin-top: 25px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 6px;
+}
+
+.resume-paper p {
+    color: #444;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}
+
+.preview-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.download-btn {
+    background: #5545d9;
+}
+
+.edit-btn {
+    background: #33334f;
+}
+
+/* FEATURES */
+.features-section {
+    padding: 85px 8%;
+    background: #efeeff;
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    margin: 18px 0 12px;
+    font-size: 17px;
+}
+
+.feature-card p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background: #17152e;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #bbb;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+/* ANIMATION */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 390px;
+    }
+
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .career-cards,
+    .features-grid,
+    #dynamicFields {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    #detailsForm {
+        padding: 20px;
+    }
+
+    .career-section h2,
+    .features-section h2,
+    .preview-heading h2 {
+        font-size: 27px;
+    }
+
+    .resume-paper {
+        padding: 22px;
+    }
+}
+
+/* PRINT / PDF */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #resumePreview,
+    #resumePreview * {
+        visibility: visible;
+    }
+
+    #resumePreview {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        padding: 20px;
+    }
+
+    .preview-actions {
+        display: none;
+    }
+
+    @page {
+        margin: 15mm;
+    }
+}
